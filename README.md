@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=640&lines=XR+%2F+HCI+Researcher+%F0%9F%A5%BD;Building+interactions+for+Apple+Vision+Pro;Digital+Twin+%C3%97+Industrial+Data+Visualization;1st+author+%40+IEEE+ISMAR+2026" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=640&lines=%40+Pohang+Technopark+AI+Convergence+Team;XR+%2F+HCI+Researcher+%F0%9F%A5%BD;Building+interactions+for+Apple+Vision+Pro;Digital+Twin+%C3%97+Industrial+Data+Visualization;1st+author+%40+IEEE+ISMAR+2026" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,11 +16,13 @@
 ### 🙋‍♂️ About Me
 
 안녕하세요, **강형준(Hyeongjun Kang)** 입니다.<br/>
-사람이 XR 공간에서 더 편하게 상호작용하는 방법을 연구하고, 산업 현장 데이터를 디지털 트윈으로 보여주는 시스템을 만듭니다.
+사람이 XR 공간에서 더 편하게 상호작용하는 방법을 연구했고, 산업 현장 데이터를 디지털 트윈으로 보여주는 시스템을 만들어 왔습니다.<br/>
+지금은 **포항테크노파크 AI융합산업팀**에서 일하고 있습니다.
 
+- 💼 **포항테크노파크 AI융합산업팀** 사원 (2026.12 ~)
 - 🎓 컴퓨터공학부 소프트웨어전공 공학사 (2026.08)
 - 🥽 관심 분야: **XR 인터랙션 · HCI · 디지털 트윈 · 3D Gaussian Splatting**
-- 🛠 연구실 참여연구원으로 **10개 이상의 정부·산학 과제** 개발과 보고 실무 수행
+- 🛠 대학 연구실 참여연구원으로 **10개 이상의 정부·산학 과제** 개발과 보고 실무 수행
 - 🏆 2026 한국디지털콘텐츠학회 하계종합학술대회 대학생논문경진대회 **동상**
 
 ---
